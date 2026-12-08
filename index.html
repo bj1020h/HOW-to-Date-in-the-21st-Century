@@ -100,12 +100,17 @@ h2{font-family:"Nanum Myeongjo",serif;font-weight:800;font-size:clamp(22px,4.4vw
 .foot{text-align:center;font-size:13px;color:var(--mute);margin-top:22px}
 @media(max-width:600px){
   .cover-grid{grid-template-columns:minmax(0,1fr)}
-  .card{order:-1}
+  .card{display:none}
   .stamp{width:84px;height:84px;font-size:19px}.stamp b{font-size:30px}
   .rname{padding-right:84px}.rone{padding-right:0}
   .pair{grid-template-columns:minmax(0,1fr)}
   .track{gap:3px}.track i{height:11px}
   .bar{grid-template-columns:4em minmax(0,1fr) 3em}.bar small,.nav span{display:none}
+}
+@media(max-height:500px) and (orientation:landscape){
+  .wrap{padding-top:10px}.sheet{padding:18px 22px}.head{margin-bottom:12px}
+  .track{margin-bottom:12px}h2{font-size:20px;margin-bottom:12px}
+  .opt{min-height:48px;padding:9px 14px}.opts{gap:8px}.nav{margin-top:14px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
